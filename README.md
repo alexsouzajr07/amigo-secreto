@@ -25,4 +25,4 @@ O computador escolhe quem cada pessoa vai presentear no amigo secreto de acordo 
 
 **Alex Junior**
 
-Estou começando minha jornada na programação e este projeto faz parte do meu aprendizado. 🚀
+Estou começando minha jornada na programação e este projeto faz parte do meu aprendizado. 
